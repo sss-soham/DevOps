@@ -1,1 +1,31 @@
-Docker\Docker_Practice_Project\node_modules
+# Dependencies
+node_modules/
+
+# OS junk
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+
+# Course exercise files (not my work)
+Ex_Files*/
+Docker/Learning Docker/
+Docker/Docker_Your First Project/
+*.zip
+
+# Secrets: never commit
+.env
+*.env
+env_vars
+*.pem
+*.key
+.aws/
+*credentials*
+*accessKeys*.csv
+
+# Terraform (Feb 2027)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
