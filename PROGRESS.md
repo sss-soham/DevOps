@@ -21,6 +21,9 @@
 | AWS SAA exam | ⏳ Target: Jan 20 – 31, 2027 |
 | Practice exam best score | — (starts Week 7, need 80%+) |
 | Bandit levels | 12 / 34 |
+| AWS account | Free plan, opened Dec 3, 2026. $100 credits (+$100 earnable) |
+| ⚠️ Free plan expires | **Feb 24, 2027** (or when credits run out) |
+| 📌 Upgrade to paid plan | **~Feb 20, 2027**: leftover credits stay valid until ~Dec 2027 |
 
 ---
 
@@ -38,7 +41,7 @@
 | 8 | Jan 20 – 31 | Practice exams 4–6, book + take SAA | ⏳ |
 
 ### Week 1 checklist (Dec 2 – 8)
-- [ ] AWS account created
+- [x] AWS account created (Dec 3)
 - [ ] **Billing alert / budget set (do this first)**
 - [ ] Root MFA on, IAM admin user for daily use
 - [ ] AWS CLI installed + `aws configure`
@@ -85,6 +88,15 @@ Newest first. One entry per week, written from commits pushed that week.
 | Oct 26, 2026 | GitHub Actions CI/CD practice project (Gradle + Docker Hub) |
 | Oct 27 – Dec 1, 2026 | ⚠️ No commits (37-day gap) |
 | Dec 2, 2026 | README: new roadmap, AWS phase |
+
+---
+
+## 💳 AWS account rules
+- Never use AWS Organizations or Control Tower on this account: it auto-upgrades to paid and kills the credits
+- Delete NAT Gateway, ALB, RDS, EKS the same day; stop EC2 when not practicing
+- Check Billing → Credits every Sunday
+- Earn the extra $100 via the Free Tier activities
+- No new free accounts: not eligible after a previous account
 
 ---
 
