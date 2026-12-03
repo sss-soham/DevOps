@@ -3,7 +3,7 @@
 > Auto-updated every Sunday from this repo's commits + the plan in [README.md](README.md).
 > Plan lives in README. This file = reality check against the plan.
 
-**Last updated:** Dec 3, 2026
+**Last updated:** Dec 4, 2026
 **Current phase:** 5 — AWS deep dive + SAA exam (Dec 2, 2026 – Jan 31, 2027)
 **Current week:** AWS Week 1 (Dec 2 – 8)
 **Job target:** June 2027
@@ -14,13 +14,17 @@
 
 | Item | Status |
 |------|--------|
-| Phase on track? | 🟡 Just started. Week 1 in progress |
-| Commits this week (Dec 2 – 8) | 1 (README roadmap update) |
+| Phase on track? | 🟢 On track. Day 1 tasks all done |
+| Commits this week (Dec 2 – 8) | 6 (2 days with commits: Dec 2, Dec 3) |
 | Longest gap so far | 37 days (Oct 26 → Dec 2, 2026) |
-| Daily-commit rule | 🔴 Broken. Restart streak this week |
+| Daily-commit rule | 🟡 Streak restarted Dec 3. Current streak: 2 days |
 | AWS SAA exam | ⏳ Target: Jan 20 – 31, 2027 |
 | Practice exam best score | — (starts Week 7, need 80%+) |
 | Bandit levels | 12 / 34 |
+| Maarek SAA course | Sections 1–3 done (to lecture 10). Next: Section 4 IAM & CLI. Total course 27.5h |
+| AWS account | Free plan, opened Dec 3, 2026. $100 credits (+$100 earnable) |
+| ⚠️ Free plan expires | **Feb 24, 2027** (or when credits run out) |
+| 📌 Upgrade to paid plan | **~Feb 20, 2027**: leftover credits stay valid until ~Dec 2027 |
 
 ---
 
@@ -38,13 +42,14 @@
 | 8 | Jan 20 – 31 | Practice exams 4–6, book + take SAA | ⏳ |
 
 ### Week 1 checklist (Dec 2 – 8)
-- [ ] AWS account created
-- [ ] **Billing alert / budget set (do this first)**
+- [x] AWS account created (Dec 3), region ap-south-1
+- [x] Budgets set (Dec 3): zero-spend + $5 monthly excluding Credit, alert at 80%
+- [x] Maarek Sections 1–3: Getting Started (Dec 3)
 - [ ] Root MFA on, IAM admin user for daily use
 - [ ] AWS CLI installed + `aws configure`
 - [ ] Maarek course: IAM + EC2 fundamentals sections
 - [ ] Launch EC2, SSH in, run Docker app
-- [ ] `AWS/` folder created with week-1 notes, pushed
+- [x] `AWS/` folder created with week-1 notes, pushed (Dec 3)
 
 ---
 
@@ -70,10 +75,11 @@
 Newest first. One entry per week, written from commits pushed that week.
 
 ### Week of Dec 2 – 8, 2026 (AWS Week 1)
-- **Commits:** 1 so far — `Update README - Dec 2026 roadmap, AWS phase` (Dec 2)
-- **Done:** Roadmap reset to June 2027 target; AWS 8-week plan written
-- **Not yet in repo:** `AWS/` folder, any AWS notes or builds
-- **Next:** Billing alert → IAM → EC2. Push notes daily.
+- **Dec 2:** README roadmap reset to June 2027, AWS 8-week plan
+- **Dec 3:** Progress tracker added; repo cleaned (2,290 → 53 files: course files, node_modules, OS junk removed; `.gitignore` hardened); AWS account created; 2 budgets set; Maarek Sections 1–3; `AWS/week1-notes.md` pushed 23:54 → streak day 1
+- **Next (Dec 4):** Maarek Section 4 IAM. Root MFA, IAM user `soham-admin` + MFA, switch to IAM login
+- **Next (Dec 5):** AWS CLI in WSL, `aws configure`
+- **Next (Dec 6):** EC2 Fundamentals + launch EC2, run Docker app
 
 ### Catch-up: history before tracker started
 | Period | What got pushed |
@@ -85,6 +91,16 @@ Newest first. One entry per week, written from commits pushed that week.
 | Oct 26, 2026 | GitHub Actions CI/CD practice project (Gradle + Docker Hub) |
 | Oct 27 – Dec 1, 2026 | ⚠️ No commits (37-day gap) |
 | Dec 2, 2026 | README: new roadmap, AWS phase |
+
+---
+
+## 💳 AWS account rules
+- Never use AWS Organizations or Control Tower on this account: it auto-upgrades to paid and kills the credits
+- Delete NAT Gateway, ALB, RDS, EKS the same day; stop EC2 when not practicing
+- Check Billing → Credits every Sunday
+- Earn the extra $100 via the Free Tier activities
+- No new free accounts: not eligible after a previous account
+- SAA exam: book only at 80%+ on practice tests; if not ready by Jan 20, push to mid-Feb
 
 ---
 
