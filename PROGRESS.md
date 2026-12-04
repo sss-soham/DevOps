@@ -104,6 +104,14 @@ Newest first. One entry per week, written from commits pushed that week.
 
 ---
 
+## 🗓️ Schedule rules (set Dec 4, 2026)
+- **Never cut a day's planned tasks.** Daily plan stays full; office work gets adjusted around it.
+- **Mon, Thu, Fri, Sat, Sun = work from home** → full plan, extra buffer available.
+- **Tue + Wed = office days, tight** → plan the lightest-but-complete items there (lectures, notes, revision); put heavy hands-on builds on WFH days.
+- Anything not finished on a day carries to the next WFH day, not dropped.
+
+---
+
 ## ⚠️ Rules (from README)
 - One commit every day. Two missed days = alarm.
 - Build something every week.
