@@ -5,3 +5,16 @@
 - Region: ap-south-1 (Mumbai)
 - Budget 1: zero-spend (alerts on any real charge > $0.01)
 - Budget 2: $5 monthly, excludes Credit, alert at 80% ($4) - catches credit burn
+
+## Dec 4, 2026 - Section 4: IAM (lectures + hands-on)
+- IAM = global service. Root = account owner, use only for account/billing tasks
+- Users = people/apps. Groups = collections of users (only users, no nested groups)
+- Policies = JSON docs: Version, Statement -> Effect (Allow/Deny), Action, Resource (+ Principal, Condition)
+- Attach policies to groups, not individual users. Least privilege principle
+- Inline policy = attached directly to one user (avoid)
+- MFA = password + device code. Enabled on root + soham-admin
+- Password policy set
+- Hands-on: group `admins` (AdministratorAccess), user `soham-admin` + MFA, tested policy changes
+- AWS CLI v2 installed on Windows
+- Exam traps: user vs group vs role | managed vs inline policy | root vs IAM user
+- Cost tools: Budgets = my fixed limit alert | Cost Explorer = spend graphs | Cost Anomaly Detection = ML finds unusual spend (auto-enabled, free)
