@@ -219,7 +219,7 @@ A role has 2 parts:
 
 Common roles: EC2 instance role, Lambda execution role, CloudFormation role, GitHub Actions role via OIDC (CI/CD without stored keys).
 
-**Hands-on:** created `ec2-demo-role` → trusted entity **EC2** → `IAMReadOnlyAccess`. Will attach to EC2 in Section 5 and run `aws iam list-users` inside it with no `aws configure`.
+**Hands-on:** created `DemoRoleForEC2` → trusted entity **EC2** → `IAMReadOnlyAccess`. Will attach to EC2 in Section 5 and run `aws iam list-users` inside it with no `aws configure`.
 
 ---
 

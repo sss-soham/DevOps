@@ -22,6 +22,6 @@
 ## Dec 5, 2026 - Section 4 complete
 - CLI hands-on: iam list-users, s3 ls, ec2 describe-regions
 - CloudShell: lecture done, hands-on blocked (account verification pending)
-- IAM Roles: created ec2-demo-role (trusted entity EC2, IAMReadOnlyAccess)
+- IAM Roles: created DemoRoleForEC2 (trusted entity EC2, IAMReadOnlyAccess)
 - Security tools: Credentials Report downloaded, Access Advisor checked
 - IAM best practices + summary, Section 4 quiz done
