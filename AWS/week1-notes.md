@@ -18,3 +18,10 @@
 - AWS CLI v2 installed on Windows
 - Exam traps: user vs group vs role | managed vs inline policy | root vs IAM user
 - Cost tools: Budgets = my fixed limit alert | Cost Explorer = spend graphs | Cost Anomaly Detection = ML finds unusual spend (auto-enabled, free)
+
+## Dec 5, 2026 - Section 4 complete
+- CLI hands-on: iam list-users, s3 ls, ec2 describe-regions
+- CloudShell: lecture done, hands-on blocked (account verification pending)
+- IAM Roles: created ec2-demo-role (trusted entity EC2, IAMReadOnlyAccess)
+- Security tools: Credentials Report downloaded, Access Advisor checked
+- IAM best practices + summary, Section 4 quiz done
