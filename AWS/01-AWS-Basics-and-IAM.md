@@ -193,13 +193,83 @@ If the password is stolen, the attacker still can't log in without the device.
 - Explicit **Deny** beats Allow
 - IAM is **global**; most other services are **regional**
 - EC2 needs AWS access → **IAM Role**, never stored keys
+- All users' credential status → **Credentials Report** | unused permissions of one user → **Access Advisor**
+- IAM security = **your** responsibility in the Shared Responsibility Model
 - Fixed spend alert → Budgets | unusual spend → Cost Anomaly Detection
 - Region choice: compliance > latency > service availability > pricing
 
 ---
 
-## ⏭️ Still to cover in Section 4
-- IAM Roles for services (hands-on: role for EC2)
-- IAM Security Tools: **Credentials Report** (account level) + **Access Advisor** (user level)
-- IAM best practices + Shared Responsibility Model for IAM
-- CloudShell
+## 8. IAM Roles (Dec 5)
+
+**Problem:** an AWS service (EC2, Lambda) needs permissions. It can't type a password, and storing access keys on it is risky (stolen if hacked, never expire).
+**Solution:** an **IAM role** = a set of permissions with no permanent owner, which a trusted entity temporarily "assumes".
+
+Analogy: a hotel key card at the front desk. Whoever is allowed picks it up, uses it, and it expires.
+
+| | IAM User | IAM Role |
+|--|---------|---------|
+| For | People | AWS services, other accounts, temporary access |
+| Credentials | Permanent (password, access keys) | **Temporary, auto-rotated** |
+| Login | Console + CLI | No login, it's **assumed** |
+
+A role has 2 parts:
+- **Trust policy**: WHO can assume it (e.g. EC2 service)
+- **Permission policy**: WHAT it can do (e.g. IAMReadOnlyAccess)
+
+Common roles: EC2 instance role, Lambda execution role, CloudFormation role, GitHub Actions role via OIDC (CI/CD without stored keys).
+
+**Hands-on:** created `ec2-demo-role` → trusted entity **EC2** → `IAMReadOnlyAccess`. Will attach to EC2 in Section 5 and run `aws iam list-users` inside it with no `aws configure`.
+
+---
+
+## 9. IAM Security Tools (Dec 5)
+
+| Tool | Level | Shows |
+|------|-------|-------|
+| **IAM Credentials Report** | **Account** | CSV of all users + status of their passwords, access keys, MFA, last used |
+| **IAM Access Advisor** | **User** | Which services a user has permission for + **when they last used them** → remove unused permissions (least privilege) |
+
+**Hands-on:** downloaded the Credentials Report; checked Access Advisor on `soham-admin`.
+
+> Exam trap: "List all users and their credential status" → **Credentials Report**. "Find permissions a user never uses" → **Access Advisor**.
+
+---
+
+## 10. CLI + CloudShell (Dec 5)
+
+CLI commands run (as `soham-admin`):
+```bash
+aws iam list-users                     # lists IAM users
+aws s3 ls                              # lists S3 buckets (empty for now)
+aws ec2 describe-regions --output table
+```
+
+**CloudShell** = browser terminal inside the AWS console, AWS CLI pre-installed, uses your console login (no access keys), 1 GB persistent storage per region, can upload/download files.
+Hands-on blocked: "account verification is in progress" (new account, up to 2 days). Account-level issue, not a permissions issue. Retry: Actions → Delete → reopen.
+
+---
+
+## 11. IAM Best Practices
+
+- Don't use root except for account setup / root-only tasks
+- One physical user = one IAM user. Never share credentials
+- Assign users to groups, attach permissions to groups
+- Strong password policy
+- Enforce MFA
+- Use **roles** for AWS services
+- Access keys only for CLI/SDK, never share
+- Audit with Credentials Report + Access Advisor
+
+### Shared Responsibility Model for IAM
+| AWS is responsible for | You are responsible for |
+|------------------------|-------------------------|
+| Infrastructure (global network security) | Users, groups, roles, policies: creating and monitoring them |
+| Configuration and vulnerability analysis | Enabling MFA on all accounts |
+| Compliance validation | Rotating keys often |
+| | Using IAM tools to apply the right permissions |
+| | Analyzing access patterns and reviewing permissions |
+
+---
+
+## ✅ Section 4 complete (Dec 5): lectures, hands-on and quiz
