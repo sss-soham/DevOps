@@ -25,3 +25,9 @@
 - IAM Roles: created DemoRoleForEC2 (trusted entity EC2, IAMReadOnlyAccess)
 - Security tools: Credentials Report downloaded, Access Advisor checked
 - IAM best practices + summary, Section 4 quiz done
+
+## Dec 6, 2026 - Sunday revision
+- Reread 01-AWS-Basics-and-IAM.md
+- Notebook set up: README, index, Sections 3-4 page (blue/red/green)
+- Revision quiz (10 Qs, Sections 3-4): 10/10
+- EC2 (Section 5 + launch) moved to Mon Dec 7
