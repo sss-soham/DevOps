@@ -18,9 +18,10 @@
 | Commits this week (Dec 2 – 8, so far) | 11 (+5 PR merges). Days with commits: 5 / 5 (Dec 2, 3, 4, 5, 6) |
 | Longest gap this week | 0 days. No missed day since Dec 2 |
 | Longest gap overall | 37 days (Oct 26 → Dec 2, 2026) |
-| Daily-commit rule | 🟢 5 days in a row. Note: Dec 6 commit = 1-line fix at 00:01, really Dec 5 night. Need a real Dec 6 commit |
+| Daily-commit rule | 🟢 5 days in a row (Dec 2–6). Dec 6 real commit: Sunday revision, 21:01 |
 | AWS SAA exam | ⏳ Target: Jan 20 – 31, 2027 |
 | Practice exam best score | — (starts Week 7, need 80%+) |
+| Revision quiz | Sections 3–4: **10/10** (Dec 6) |
 | Bandit levels | 12 / 34 |
 | Maarek SAA course | Sections 1–4 done (Getting Started, IAM & CLI + quiz). Next: Section 5 EC2 Fundamentals. Total course 27.5h |
 | CloudShell | ⚠️ Hands-on blocked: account verification pending (Dec 5) |
@@ -104,12 +105,12 @@ Newest first. One entry per week, written from commits pushed that week.
 - EC2 Fundamentals (Maarek Section 5) not started. Was planned Dec 6
 - Security Groups, EC2 launch, SSH, Docker app on EC2 = Week 1 build, still 0%
 - CloudShell hands-on blocked (account verification pending)
-- Sunday revision of old notes: no commit evidence
+- ~~Sunday revision of old notes: no commit evidence~~ ✅ Done 21:01: reread IAM notes, notebook set up, quiz 10/10
 - README "Last updated" still Dec 2
 
 **Rest of Week 1:**
-- **Dec 6 (Sun, today):** Maarek Section 5 EC2 lectures; 30 min revision of old notes; push something real
-- **Dec 7 (Mon, WFH):** Launch t2/t3.micro EC2 (free tier), SG for 22 + app port, SSH in, install Docker, run `Docker/Docker_Practice_Project`. Screenshot + notes. Stop instance after
+- **Dec 6 (Sun):** ✅ Revision day: reread notes, notebook (README + index + Sections 3–4 page), quiz 10/10. EC2 lectures moved to Mon
+- **Dec 7 (Mon, WFH, heavy):** Maarek Section 5 EC2 lectures + launch t2/t3.micro EC2 (free tier), SG for 22 + app port, SSH in, install Docker, run `Docker/Docker_Practice_Project`. Screenshot + notes. Stop instance after
 - **Dec 8 (Tue, office):** light. Finish EC2 lectures/quiz, write build notes. Check verification status for CloudShell
 
 **Next week focus (Week 2, Dec 9 – 15):** EBS/EFS/AMI → ALB + ASG with 2 instances serving the app. Don't start Week 2 until EC2 + Docker app runs.
