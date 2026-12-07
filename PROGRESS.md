@@ -3,9 +3,9 @@
 > Auto-updated every Sunday from this repo's commits + the plan in [README.md](README.md).
 > Plan lives in README. This file = reality check against the plan.
 
-**Last updated:** Dec 6, 2026 (Sun)
+**Last updated:** Dec 7, 2026 (Mon)
 **Current phase:** 5 — AWS deep dive + SAA exam (Dec 2, 2026 – Jan 31, 2027)
-**Current week:** AWS Week 1 (Dec 2 – 8), day 5 of 7. Week 2 starts Wed Dec 9
+**Current week:** AWS Week 1 (Dec 2 – 8), day 6 of 7. Week 1 build ✅ done. Week 2 starts Wed Dec 9
 **Job target:** June 2027
 
 ---
@@ -14,16 +14,16 @@
 
 | Item | Status |
 |------|--------|
-| Phase on track? | 🟡 Mostly on track. IAM + CLI done. EC2 + Docker app (planned Dec 6) not started yet; 2 days left in Week 1 |
-| Commits this week (Dec 2 – 8, so far) | 11 (+5 PR merges). Days with commits: 5 / 5 (Dec 2, 3, 4, 5, 6) |
+| Phase on track? | 🟢 On track. IAM + CLI done. Week 1 build done Dec 7: Docker app running on EC2. Dec 8 = Section 5 quiz + notes |
+| Commits this week (Dec 2 – 8, so far) | 11+ (+7 PR merges). Days with commits: 6 / 6 (Dec 2 – 7) |
 | Longest gap this week | 0 days. No missed day since Dec 2 |
 | Longest gap overall | 37 days (Oct 26 → Dec 2, 2026) |
-| Daily-commit rule | 🟢 5 days in a row (Dec 2–6). Dec 6 real commit: Sunday revision, 21:01 |
+| Daily-commit rule | 🟢 6 days in a row (Dec 2–7). Dec 7: `02-EC2.md` 17:16 |
 | AWS SAA exam | ⏳ Target: Jan 20 – 31, 2027 |
 | Practice exam best score | — (starts Week 7, need 80%+) |
 | Revision quiz | Sections 3–4: **10/10** (Dec 6) |
 | Bandit levels | 12 / 34 |
-| Maarek SAA course | Sections 1–4 done (Getting Started, IAM & CLI + quiz). Next: Section 5 EC2 Fundamentals. Total course 27.5h |
+| Maarek SAA course | Sections 1–4 done. Section 5 EC2 Fundamentals: lectures + hands-on done Dec 7, quiz left. Total course 27.5h |
 | CloudShell | ⚠️ Hands-on blocked: account verification pending (Dec 5) |
 | AWS account | Free plan, opened Dec 3, 2026. $100 credits (+$100 earnable) |
 | ⚠️ Free plan expires | **Feb 24, 2027** (or when credits run out) |
@@ -53,13 +53,13 @@
 - [x] Maarek Section 4: IAM & CLI + quiz (Dec 5)
 - [x] IAM role `DemoRoleForEC2` (EC2 trust, IAMReadOnlyAccess); Credentials Report + Access Advisor (Dec 5)
 - [x] `AWS/01-AWS-Basics-and-IAM.md` study notes (Dec 5)
-- [ ] Maarek Section 5: EC2 Fundamentals
-- [ ] Security Groups hands-on
-- [ ] Launch EC2, SSH in, run Docker app
+- [ ] Maarek Section 5: EC2 Fundamentals (lectures + hands-on done Dec 7; quiz Dec 8)
+- [x] Security Groups hands-on (Dec 7: removed/re-added port 80 → timeout = SG)
+- [x] Launch EC2, SSH in, run Docker app (Dec 7: user-data httpd, SSH + Instance Connect, `Docker_Practice_Project` + Mongo on :3000)
 - [x] `AWS/` folder created with week-1 notes, pushed (Dec 3)
 
 ### Week 2 checklist (Dec 9 – 15)
-- [ ] Carry-over: EC2 + Docker app running (if not done by Dec 8)
+- [x] ~~Carry-over: EC2 + Docker app running~~ done Dec 7, no carry-over
 - [ ] Maarek: EC2 Solutions Architect Associate level (EBS, AMI, instance store, EFS)
 - [ ] Hands-on: EBS volume attach + snapshot; custom AMI from the Docker-app instance
 - [ ] EFS mount on 2 instances (delete after)
@@ -90,6 +90,15 @@
 ## 📓 Weekly log
 
 Newest first. One entry per week, written from commits pushed that week.
+
+### ✅ Dec 7, 2026 (Mon, WFH): Week 1 build done
+- Maarek Section 5 lectures: EC2 basics, user data, instance types, Security Groups, purchasing options
+- 🟢 EC2 launched with user-data httpd; SG test (port 80 off → timeout, on → loads)
+- 🟢 SSH from Windows with `EC2Tutorial.pem` + EC2 Instance Connect
+- 🟢 Instance role demo: `aws iam list-users` inside EC2 via `DemoRoleForEC2` (no keys on the box)
+- 🟢 **Week 1 build:** Docker on EC2 (Amazon Linux 2023), `Docker_Practice_Project` + Mongo, profile app loads on `http://<public-ip>:3000`. Instance stopped
+- Debugged 3 bugs (see `AWS/week1-notes.md`); repo fixes in PR #15
+- **Dec 8 (Tue, office):** Section 5 quiz, CloudShell verification check. **Dec 9 (Wed):** Week 2 starts (EBS/AMI/EFS lectures)
 
 ### 🔄 Sunday update: Dec 6, 2026 (AWS Week 1, day 5 of 7)
 **Commits (Nov 29 – Dec 6, IST):** 11 + 5 PR merges
