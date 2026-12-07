@@ -9,7 +9,10 @@ This is Soham's DevOps learning repo. Read this first in every session.
 
 ## Where things live
 - Repo on his laptop: `/e/Coding/DevOps` (Windows, MSYS2 UCRT64 / Git Bash terminal)
-- `AWS/0N-<Topic>.md` = **study notes per topic** (revision material). Current: `01-AWS-Basics-and-IAM.md`, `02-EC2.md`
+- **Two study formats per Maarek section (both kept, both grow):**
+  - `AWS/0N-<Topic>.md` = markdown notes (readable on GitHub, portfolio). Current: `01-AWS-Basics-and-IAM.md`, `02-EC2.md`
+  - `AWS/guides/Section-NN-<Topic>.pdf` = detailed PDF study guide with diagrams, made in the claude.ai DevOps project chat. Claude Code's job: put the PDF in `AWS/guides/`, commit, PR, merge
+  - PDF content: own words + own diagrams (no copied course slides), 🟢 hands-on, 🔴 exam traps, "Beyond the course" box, self-test
 - `AWS/weekN-notes.md` = **daily log** (what he did each day). Not for revision
 - `PROGRESS.md` = tracker. Also auto-updated every Sunday 8:07 PM IST by a scheduled task that opens a PR
 
@@ -19,7 +22,8 @@ This is Soham's DevOps learning repo. Read this first in every session.
 - After he finishes a topic: update the matching `AWS/0N-*.md` notes (concepts + tables + his hands-on + 🔴 exam traps) and `PROGRESS.md`.
 - Only write hands-on he actually did. Ask if unsure.
 - Daily commit before midnight IST: append to `AWS/weekN-notes.md` with a clear message (e.g. `AWS week 2: EBS snapshots + AMI`).
-- **Git flow:** new branch → commit → push → PR → Soham merges. Don't push straight to `main`.
+- **Git flow:** new branch → commit → push → PR → merge. Claude Code may merge PRs when Soham asks. Don't push straight to `main`.
+- Claude Code also helps with SSH to EC2 and debugging on his laptop.
 
 ## Schedule rules
 - Never cut a day's planned tasks; carry leftovers to the next WFH day.
