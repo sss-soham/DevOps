@@ -5,7 +5,7 @@
 
 **Last updated:** Dec 6, 2026 (Sun)
 **Current phase:** 5 — AWS deep dive + SAA exam (Dec 2, 2026 – Jan 31, 2027)
-**Current week:** AWS Week 1 (Dec 2 – 8), day 5 of 7. Week 2 starts Mon Dec 9
+**Current week:** AWS Week 1 (Dec 2 – 8), day 5 of 7. Week 2 starts Wed Dec 9
 **Job target:** June 2027
 
 ---
