@@ -31,3 +31,18 @@
 - Notebook set up: README, index, Sections 3-4 page (blue/red/green)
 - Revision quiz (10 Qs, Sections 3-4): 10/10
 - EC2 (Section 5 + launch) moved to Mon Dec 7
+
+## Dec 7, 2026 - Section 5: EC2 + Week 1 build ✅
+- Lectures: EC2 basics, user data, instance types, Security Groups, purchasing options
+- Launched EC2 with user data installing httpd -> page loads on public IP
+- SG test: removed port 80 -> timeout, added back -> loads (SG changes apply live)
+- SSH from Windows (Git Bash) with EC2Tutorial.pem + EC2 Instance Connect
+- Instance role: `aws iam list-users` inside EC2 works via DemoRoleForEC2 (no access keys on the instance)
+- Week 1 build: installed Docker + git on Amazon Linux 2023, cloned repo, ran Mongo container + built `my-app:1.0` from Docker_Practice_Project, `--network host`, SG port 3000 from My IP -> profile app works in browser
+- Instance stopped after
+
+### Debugging lessons (red notebook)
+1. `ENOENT /home/app/index.html` -> Dockerfile only does `COPY ./app`, index.html was outside app/. COPY only sees the path you give it; missing file shows up only at runtime
+2. `EADDRINUSE :3000` -> old container `app` (profile-app image) still held port 3000. Check `docker ps -a` before blaming code
+3. Blank page -> browser JS called `fetch('http://localhost:3000/...')`. Frontend JS runs in the browser, so localhost = my laptop. Fix: relative URLs (`/get-profile`)
+- Repo fixes for 1 + 3: PR #15
