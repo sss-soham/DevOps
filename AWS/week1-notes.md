@@ -46,3 +46,8 @@
 2. `EADDRINUSE :3000` -> old container `app` (profile-app image) still held port 3000. Check `docker ps -a` before blaming code
 3. Blank page -> browser JS called `fetch('http://localhost:3000/...')`. Frontend JS runs in the browser, so localhost = my laptop. Fix: relative URLs (`/get-profile`)
 - Repo fixes for 1 + 3: PR #15
+
+## Dec 8, 2026 - Section 5 complete (office day)
+- Maarek Section 5 (EC2 Fundamentals) quiz done -> Section 5 fully complete
+- CloudShell still blocked: "account verification in progress" (since Dec 5). Retried, then opened AWS Support case (Account / verification): "Account verification pending for over 3 days, CloudShell blocked"
+- Week 1 closed. Week 2 starts Wed Dec 9 with Section 6 (EC2 SAA level)
