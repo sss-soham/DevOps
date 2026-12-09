@@ -3,9 +3,9 @@
 > Auto-updated every Sunday from this repo's commits + the plan in [README.md](README.md).
 > Plan lives in README. This file = reality check against the plan.
 
-**Last updated:** Dec 8, 2026 (Tue)
+**Last updated:** Dec 9, 2026 (Wed)
 **Current phase:** 5 — AWS deep dive + SAA exam (Dec 2, 2026 – Jan 31, 2027)
-**Current week:** AWS Week 1 (Dec 2 – 8) ✅ done. Week 2 starts Wed Dec 9
+**Current week:** AWS Week 2 (Dec 9 – 15). Day 1: Section 6 done
 **Job target:** June 2027
 
 ---
@@ -23,7 +23,7 @@
 | Practice exam best score | — (starts Week 7, need 80%+) |
 | Revision quiz | Sections 3–4: **10/10** (Dec 6) |
 | Bandit levels | 12 / 34 |
-| Maarek SAA course | Sections 1–5 done (Section 5 quiz Dec 8). Next: Section 6 EC2 SAA level. Total course 27.5h |
+| Maarek SAA course | Sections 1–6 done (Section 6 quiz Dec 9). Next: Section 7 EBS/AMI/EFS (Thu Dec 10). Total course 27.5h |
 | CloudShell | ⚠️ Hands-on blocked: account verification pending since Dec 5. AWS Support case opened Dec 8 |
 | AWS account | Free plan, opened Dec 3, 2026. $100 credits (+$100 earnable) |
 | ⚠️ Free plan expires | **Feb 24, 2027** (or when credits run out) |
@@ -60,8 +60,8 @@
 
 ### Week 2 checklist (Dec 9 – 15)
 - [x] ~~Carry-over: EC2 + Docker app running~~ done Dec 7, no carry-over
-- [ ] Maarek Section 6: EC2 SAA level (Elastic IPs, placement groups, ENI, hibernate). Wed Dec 9
-- [ ] Maarek Section 7: EC2 instance storage (EBS, AMI, instance store, EFS). Start Wed Dec 9, finish Thu Dec 10
+- [x] Maarek Section 6: EC2 SAA level (Elastic IPs, placement groups, ENI, hibernate) + all hands-on + quiz. Done Wed Dec 9
+- [ ] Maarek Section 7: EC2 instance storage (EBS, AMI, instance store, EFS). Thu Dec 10 (WFH)
 - [ ] Hands-on: EBS volume attach + snapshot; custom AMI from the Docker-app instance. Thu Dec 10
 - [ ] EFS mount on 2 instances (delete after). Thu Dec 10
 - [ ] Maarek Section 8: ELB (ALB/NLB/GWLB) + Auto Scaling Groups. Fri Dec 11
@@ -91,6 +91,11 @@
 ## 📓 Weekly log
 
 Newest first. One entry per week, written from commits pushed that week.
+
+### ✅ Dec 9, 2026 (Wed, office): Section 6 done, Week 2 day 1
+- Maarek Section 6 (EC2 SAA level) complete: private vs public vs Elastic IP, placement groups, ENI, EC2 Hibernate, each with hands-on + Section 6 quiz
+- Daily log moved to `AWS/week2-notes.md`
+- **Next:** Thu Dec 10 (WFH) Section 7 EBS/AMI/EFS lectures + EBS snapshot, custom AMI, EFS hands-on
 
 ### ✅ Dec 8, 2026 (Tue, office): Section 5 done, Week 1 closed
 - Maarek Section 5 quiz done → Section 5 EC2 Fundamentals complete
