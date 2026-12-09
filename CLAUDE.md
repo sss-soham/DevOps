@@ -29,7 +29,7 @@ This is Soham's DevOps learning repo. Read this first in every session.
 - Never cut a day's planned tasks; carry leftovers to the next WFH day.
 - **Tue + Wed = office days (tight)** → lectures, notes, revision only.
 - **Mon, Thu–Sun = WFH** → heavy hands-on builds.
-- Sunday: 30 min revision of old notes.
+- **Sunday = revision day**: revise everything learnt that whole week. No new topics, no builds. Billing/cleanup checks go on Saturday.
 - SAA exam: book only at 80%+ on practice tests; if not ready by Jan 20, push to mid-Feb.
 
 ## AWS account rules
