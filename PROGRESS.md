@@ -66,7 +66,8 @@
 - [ ] EFS mount on 2 instances (delete after). Thu Dec 10
 - [ ] Maarek Section 8: ELB (ALB/NLB/GWLB) + Auto Scaling Groups. Fri Dec 11
 - [ ] Build: launch template from AMI → ASG (2 instances) → ALB serving the app. Sat Dec 12
-- [ ] Delete ALB + ASG same day; check Billing → Credits Sunday Dec 13
+- [ ] Delete ALB + ASG same day + check Billing → Credits. Sat Dec 12
+- [ ] Sunday revision: whole week (Sections 6–8, EBS/AMI/EFS, ELB/ASG) + notebook red traps. Sun Dec 13
 - [ ] Notes: `AWS/week2-notes.md` pushed daily (Tue/Wed = lectures + notes only)
 
 ---
@@ -100,7 +101,7 @@ Newest first. One entry per week, written from commits pushed that week.
 ### ✅ Dec 8, 2026 (Tue, office): Section 5 done, Week 1 closed
 - Maarek Section 5 quiz done → Section 5 EC2 Fundamentals complete
 - CloudShell still blocked ("account verification in progress" since Dec 5). AWS Support case opened (Account / verification)
-- **Next 5 days:** Wed Dec 9 Section 6 + start Section 7 · Thu Dec 10 (WFH) finish Section 7 + EBS snapshot, custom AMI, EFS hands-on · Fri Dec 11 Section 8 ELB + ASG · Sat Dec 12 ALB + ASG build, delete same day · Sun Dec 13 Billing → Credits check + PROGRESS update
+- **Next 5 days:** Wed Dec 9 Section 6 + start Section 7 · Thu Dec 10 (WFH) finish Section 7 + EBS snapshot, custom AMI, EFS hands-on · Fri Dec 11 Section 8 ELB + ASG · Sat Dec 12 ALB + ASG build, delete same day, Billing → Credits check · Sun Dec 13 revision of the whole week
 
 ### ✅ Dec 7, 2026 (Mon, WFH): Week 1 build done
 - Maarek Section 5 lectures: EC2 basics, user data, instance types, Security Groups, purchasing options

@@ -188,7 +188,7 @@ DevOps/
 - One commit every day, even a single line of notes. Two missed days = alarm.
 - Build something every week.
 - No switching tracks.
-- Sunday: 30 min revision of one old notes file.
+- Sunday: revision day. Revise everything learnt that week (notes + notebook red traps), no new topics.
 
 ---
 
