@@ -7,3 +7,10 @@
 - EC2 Hibernate: lecture + hands-on
 - Section 6 quiz done -> Section 6 fully complete
 - Next: Section 7 (EBS / AMI / EFS) on Thu Dec 10 (WFH)
+
+## Dec 10, 2026 - Section 7 part 1: EBS, snapshots, AMI (WFH)
+- EBS: lecture + hands-on
+- EBS snapshots: lecture + hands-on
+- AMI: lecture + hands-on
+- Left in Section 7 (Fri Dec 11): instance store, EBS volume types, EBS Multi-Attach, EBS encryption, EFS + hands-on, EFS vs EBS, EBS/EFS cleanup, Section 7 quiz
+- Plan shift: Sat Dec 12 Section 8 (ELB + ASG) + build · Sun Dec 13 AM Section 9 (RDS/Aurora/ElastiCache), PM week revision · Mon Dec 14 Section 10 (Route 53) · rest moves forward
