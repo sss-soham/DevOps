@@ -7,6 +7,11 @@ This is Soham's DevOps learning repo. Read this first in every session.
 - Current phase: **AWS deep dive + SAA-C03 exam** (Dec 2, 2026 – Jan 31, 2027). Course: Stephane Maarek's Ultimate AWS SAA-C03 (Udemy) + his practice exams.
 - Full plan: `README.md`. Real progress vs plan: `PROGRESS.md` (read it at session start).
 
+## Day job (generic)
+- QA automation with an AI coding agent + MCP integrations, SoapUI + Groovy assertions, Jenkins CI, Jira.
+- Next step at work: learn the Jenkinsfile (stages, triggers, Docker agents, reports).
+- Keep all work code, data and details out of this public repo.
+
 ## Where things live
 - Repo on his laptop: `/e/Coding/DevOps` (Windows, MSYS2 UCRT64 / Git Bash terminal)
 - **Two study formats per Maarek section (both kept, both grow):**
