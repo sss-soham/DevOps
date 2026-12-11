@@ -16,12 +16,12 @@
 - Plan shift: Sat Dec 12 Section 8 (ELB + ASG) + build · Sun Dec 13 AM Section 9 (RDS/Aurora/ElastiCache), PM week revision · Mon Dec 14 Section 10 (Route 53) · rest moves forward
 
 ## Dec 11, 2026 - Section 7 part 2: instance store, EBS types, EFS (WFH)
-- EC2 instance store: lecture
-- EBS volume types: lecture
-- EBS Multi-Attach: lecture
-- EBS encryption: lecture
+- EC2 instance store: lecture + hands-on
+- EBS volume types: lecture + hands-on
+- EBS Multi-Attach: lecture + hands-on
+- EBS encryption: lecture + hands-on
 - Amazon EFS: lecture + hands-on
-- EFS vs EBS: lecture
+- EFS vs EBS: lecture + hands-on
 - Section 7 cleanup: EBS/EFS resources deleted
 - Section 7 quiz done -> Section 7 (EC2 instance storage) fully complete
 - Next: Section 8 (ELB + ASG) + build on Sat Dec 12 (WFH)

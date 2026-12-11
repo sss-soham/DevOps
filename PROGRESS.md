@@ -96,12 +96,12 @@
 Newest first. One entry per week, written from commits pushed that week.
 
 ### ✅ Dec 11, 2026 (Fri, WFH): Section 7 done
-- EC2 instance store: lecture
-- EBS volume types: lecture
-- EBS Multi-Attach: lecture
-- EBS encryption: lecture
+- 🟢 EC2 instance store: lecture + hands-on
+- 🟢 EBS volume types: lecture + hands-on
+- 🟢 EBS Multi-Attach: lecture + hands-on
+- 🟢 EBS encryption: lecture + hands-on
 - 🟢 Amazon EFS: lecture + hands-on
-- EFS vs EBS: lecture
+- 🟢 EFS vs EBS: lecture + hands-on
 - 🟢 Section 7 cleanup (EBS/EFS resources deleted)
 - Section 7 quiz done → **Section 7 (EC2 instance storage) complete**
 - Next: Section 8 ELB + ASG + build, Sat Dec 12
