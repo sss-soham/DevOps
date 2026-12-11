@@ -3,9 +3,9 @@
 > Auto-updated every Sunday from this repo's commits + the plan in [README.md](README.md).
 > Plan lives in README. This file = reality check against the plan.
 
-**Last updated:** Dec 10, 2026 (Thu)
+**Last updated:** Dec 11, 2026 (Fri)
 **Current phase:** 5 — AWS deep dive + SAA exam (Dec 2, 2026 – Jan 31, 2027)
-**Current week:** AWS Week 2 (Dec 9 – 15). Week 1 ✅ complete. Section 6 done (Dec 9–10). Section 7 half done (Dec 10)
+**Current week:** AWS Week 2 (Dec 9 – 15). Week 1 ✅ complete. Section 6 done (Dec 9–10). Section 7 done (Dec 10–11)
 **Job target:** June 2027
 
 ---
@@ -23,7 +23,7 @@
 | Practice exam best score | — (starts Week 7, need 80%+) |
 | Revision quiz | Sections 3–4: **10/10** (Dec 6) |
 | Bandit levels | 12 / 34 |
-| Maarek SAA course | Sections 1–6 done (Section 6 + quiz Dec 9–10, notes `AWS/03-EC2-SAA-Level.md`). Section 7: EBS, snapshots, AMI done Dec 10; rest Fri Dec 11. Total course 27.5h |
+| Maarek SAA course | Sections 1–7 done (Section 7 EC2 instance storage + quiz Dec 10–11). Next: Section 8 ELB + ASG (Sat Dec 12). Total course 27.5h |
 | CloudShell | ⚠️ Hands-on blocked: account verification pending since Dec 5. AWS Support case opened Dec 8 |
 | AWS account | Free plan, opened Dec 3, 2026. $100 credits (+$100 earnable) |
 | ⚠️ Free plan expires | **Feb 24, 2027** (or when credits run out) |
@@ -36,7 +36,7 @@
 | Week | Dates | Build goal | Status |
 |------|-------|------------|--------|
 | 1 | Dec 2 – 8 | Billing alert, IAM user + MFA, AWS CLI, launch EC2, SSH in, run Docker app on it | ✅ Done |
-| 2 | Dec 9 – 15 | ALB + ASG with 2 instances serving the app | 🔥 In progress (Section 6 done, Section 7 half) |
+| 2 | Dec 9 – 15 | ALB + ASG with 2 instances serving the app | 🔥 In progress (Sections 6–7 done) |
 | 3 | Dec 16 – 22 | Custom VPC: public + private subnets, bastion host | ⏳ |
 | 4 | Dec 23 – 29 | Static site on S3 + CloudFront; app connected to RDS | ⏳ |
 | 5 | Dec 30 – Jan 5 | GitHub Actions CD: push → build → ECR → deploy to ECS | ⏳ |
@@ -62,7 +62,7 @@
 - [x] ~~Carry-over: EC2 + Docker app running~~ done Dec 7, no carry-over
 - [x] Maarek Section 6: EC2 SAA level (private/public/Elastic IP, placement groups, ENI, hibernate) + all hands-on + quiz. Done Dec 9–10. Notes + PDF guide merged (PR #19)
 - [x] Maarek Section 7 part 1: EBS, EBS snapshots, AMI, each with hands-on. Done Thu Dec 10
-- [ ] Maarek Section 7 part 2: instance store, EBS volume types, EBS Multi-Attach, EBS encryption, EFS + hands-on, EFS vs EBS, EBS/EFS cleanup, Section 7 quiz. Fri Dec 11 (WFH)
+- [x] Maarek Section 7 part 2: instance store, EBS volume types, EBS Multi-Attach, EBS encryption, EFS + hands-on, EFS vs EBS, EBS/EFS cleanup, Section 7 quiz. Done Fri Dec 11 → Section 7 complete
 - [ ] Maarek Section 8: ELB (ALB/NLB/GWLB) + Auto Scaling Groups, lectures + hands-on. Sat Dec 12
 - [ ] Build: launch template from AMI → ASG (2 instances) → ALB serving the app. Sat Dec 12
 - [ ] Delete ALB + ASG same day + check Billing → Credits. Sat Dec 12
@@ -94,6 +94,17 @@
 ## 📓 Weekly log
 
 Newest first. One entry per week, written from commits pushed that week.
+
+### ✅ Dec 11, 2026 (Fri, WFH): Section 7 done
+- 🟢 EC2 instance store: lecture + hands-on
+- 🟢 EBS volume types: lecture + hands-on
+- 🟢 EBS Multi-Attach: lecture + hands-on
+- 🟢 EBS encryption: lecture + hands-on
+- 🟢 Amazon EFS: lecture + hands-on
+- 🟢 EFS vs EBS: lecture + hands-on
+- 🟢 Section 7 cleanup (EBS/EFS resources deleted)
+- Section 7 quiz done → **Section 7 (EC2 instance storage) complete**
+- Next: Section 8 ELB + ASG + build, Sat Dec 12
 
 ### ✅ Dec 10, 2026 (Thu, WFH): Section 7 part 1
 - 🟢 EBS: lecture + hands-on
