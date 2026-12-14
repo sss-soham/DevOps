@@ -25,3 +25,8 @@
 - Section 7 cleanup: EBS/EFS resources deleted
 - Section 7 quiz done -> Section 7 (EC2 instance storage) fully complete
 - Next: Section 8 (ELB + ASG) + build on Sat Dec 12 (WFH)
+
+## Dec 14, 2026 - no new section today
+- No new section today
+- Next: Section 8 (ELB + ASG) starts Mon Dec 15
+- Upcoming breaks (no study): village trip Dec 19-20 (tentative), family trip Dec 23-29
