@@ -53,7 +53,9 @@ Goal: DevOps Engineer or Cloud Engineer role, backed by AWS Solutions Architect 
 | 7 | Jan 13 - 19 | Well-Architected Framework, practice exams 1-3, revise weak areas | Fix gaps |
 | 8 | Jan 20 - 31 | Practice exams 4-6, book and take SAA | 🏆 Certified |
 
-**Exam rule:** book only after scoring 80%+ consistently on practice tests.
+> 📅 **Reschedule (Dec 15, 2026):** following Maarek course order instead of the week topics above. Section 8 (ELB + ASG) = Dec 15–16, then S9 RDS (Dec 17), S10 Route 53 (Dec 18), S11 Classic SA (Dec 21), S12 S3 (Dec 22), S13–16 S3 / CloudFront / Storage (Dec 30 – Jan 2), S17+ from Jan 4. No study Dec 19–20 + Dec 23–29 (trips). Day-by-day plan: [PROGRESS.md](PROGRESS.md).
+
+**Exam rule:** book only after scoring 80%+ consistently on practice tests. If not ready by Jan 20 → push to mid-Feb.
 
 ### 💸 Bill protection
 - Billing alert set on day 1
@@ -206,7 +208,7 @@ DevOps/
 ## 📊 Stats
 
 - Started: May 11, 2026
-- Last updated: December 2, 2026
+- Last updated: December 15, 2026
 - Certs: LinkedIn Docker professional certificate ✅ | AWS SAA ⏳ (target Jan 2027)
 - Bandit levels: 12
 - Job target: June 2027

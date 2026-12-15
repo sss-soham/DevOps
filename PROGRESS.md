@@ -3,9 +3,9 @@
 > Auto-updated every Sunday from this repo's commits + the plan in [README.md](README.md).
 > Plan lives in README. This file = reality check against the plan.
 
-**Last updated:** Dec 13, 2026 (Sun, weekly auto-update 20:07 IST)
+**Last updated:** Dec 15, 2026 (Tue, schedule reshuffle: Section 8 = Dec 15–16)
 **Current phase:** 5 — AWS deep dive + SAA exam (Dec 2, 2026 – Jan 31, 2027)
-**Current week:** AWS Week 2 (Dec 9 – 15), day 5 of 7. Week 1 ✅ complete. Sections 6–7 done (Dec 9–11). Section 8 + ALB/ASG build: no commits yet
+**Current week:** AWS Week 2 (Dec 9 – 15), day 5 of 7. Week 1 ✅ complete. Sections 6–7 done (Dec 9–11). Section 8 (ELB + ASG) now Tue–Wed Dec 15–16; rest shifted in course order (see 📅 Reschedule below)
 **Job target:** June 2027
 
 ---
@@ -23,7 +23,7 @@
 | Practice exam best score | — (starts Week 7, need 80%+) |
 | Revision quiz | Sections 3–4: **10/10** (Dec 6) |
 | Bandit levels | 12 / 34 |
-| Maarek SAA course | Sections 1–7 done (Section 7 EC2 instance storage + quiz Dec 10–11). Next: Section 8 ELB + ASG (planned Sat Dec 12, no commit → carry to Mon Dec 14). Total course 27.5h |
+| Maarek SAA course | Sections 1–7 done (Section 7 EC2 instance storage + quiz Dec 10–11). Now: Section 8 ELB + ASG, Dec 15–16. Total course 27.5h |
 | Study guides (PDF + md) | Sections 3, 4, 5, 6 in `AWS/guides/`. Section 7 guide + `AWS/04-*.md` notes not yet in repo |
 | CloudShell | ⚠️ Hands-on blocked: account verification pending since Dec 5. AWS Support case opened Dec 8 |
 | AWS account | Free plan, opened Dec 3, 2026. $100 credits (+$100 earnable) |
@@ -64,25 +64,36 @@
 - [x] Maarek Section 6: EC2 SAA level (private/public/Elastic IP, placement groups, ENI, hibernate) + all hands-on + quiz. Done Dec 9–10. Notes + PDF guide merged (PR #19)
 - [x] Maarek Section 7 part 1: EBS, EBS snapshots, AMI, each with hands-on. Done Thu Dec 10
 - [x] Maarek Section 7 part 2: instance store, EBS volume types, EBS Multi-Attach, EBS encryption, EFS + hands-on, EFS vs EBS, EBS/EFS cleanup, Section 7 quiz. Done Fri Dec 11 → Section 7 complete
-- [ ] Maarek Section 8: ELB (ALB/NLB/GWLB) + Auto Scaling Groups, lectures + hands-on. ~~Sat Dec 12~~ ⚠️ no commit → **Mon Dec 14 (WFH)**
-- [ ] Build: launch template from AMI → ASG (2 instances) → ALB serving the app. ~~Sat Dec 12~~ ⚠️ → **Mon Dec 14 (WFH)**
-- [ ] Delete ALB + ASG same day + check Billing → Credits. ~~Sat Dec 12~~ ⚠️ → **Mon Dec 14**, same day as build
-- [ ] Maarek Section 9: RDS + Aurora + ElastiCache. Sun Dec 13 morning (one-off: Soham's call). No commit as of 20:07 IST
-- [ ] Sunday revision: whole week (Sections 6–7 + whatever of 8–9 got done) + notebook red traps. Sun Dec 13 evening. No commit as of 20:07 IST
-- [ ] Maarek Section 10: Route 53. Was Mon Dec 14 → shifts behind Section 8 carry-over
-- [ ] Maarek Section 11: Classic Solutions Architecture (lectures + notes). Tue Dec 15 (office) → may shift
+- [ ] Maarek Section 8: ELB (ALB/NLB/GWLB) + Auto Scaling Groups. ~~Sat Dec 12~~ ~~Mon Dec 14~~ → **Tue–Wed Dec 15–16** (spills into Week 3)
+- [ ] Build: launch template from AMI → ASG (2 instances) → ALB serving the app. → **Thu Dec 17 (WFH)**
+- [ ] Delete ALB + ASG same day + check Billing → Credits. → **Thu Dec 17**, same day as build
+- [ ] Maarek Section 9: RDS + Aurora + ElastiCache. ~~Sun Dec 13~~ → **Thu Dec 17** (after build)
+- [ ] Maarek Section 10: Route 53. → **Fri Dec 18**
+- [ ] Maarek Section 11: Classic Solutions Architecture. → **Mon Dec 21**
 - [ ] Section 7 notes: `AWS/04-*.md` + `AWS/guides/Section-07-*.pdf`
 - [x] Notes: `AWS/week2-notes.md` pushed Dec 9, 10, 11. ⚠️ Dec 12 missing
 
-### Week 3 checklist (Dec 16 – 22) — from README
-- [ ] Carry-overs from Week 2 first (whatever of Section 8/9/10/11 + ALB/ASG build not done by Tue Dec 15)
-- [ ] VPC deep dive: subnets, IGW, NAT, route tables, SG vs NACL, peering, endpoints (Maarek VPC section)
-- [ ] Route 53 (Maarek Section 10, if not done Week 2)
-- [ ] Build: custom VPC, public + private subnets, bastion host, SSH via bastion to private EC2
-- [ ] NAT Gateway: delete same day (paid)
-- [ ] `AWS/week3-notes.md` daily; Tue + Wed (Dec 16–17, office) = lectures + notes only; build on Thu–Sat
-- [ ] Sat Dec 19: billing/credits + cleanup check · Sun Dec 20: full-week revision, no new topics
-- ℹ️ Course order (S9 RDS, S10 Route 53, S11 Classic SA, S12+ S3…) ≠ README week topics (VPC is late in course). Decide: jump to VPC section for Week 3 build, or follow course order and shift build
+### 📅 Reschedule (set Dec 15): course order, no sections skipped
+| Date | Day | Plan |
+|------|-----|------|
+| Dec 15 | Tue (office) | Section 8 ELB + ASG, part 1 (lectures + notes) |
+| Dec 16 | Wed (office) | Section 8 ELB + ASG, part 2 (lectures + notes + quiz) |
+| Dec 17 | Thu (WFH) | ALB + ASG build → delete same day + Billing → Credits. Then Section 9 RDS + Aurora + ElastiCache |
+| Dec 18 | Fri (WFH) | Section 10 Route 53 (+ hands-on). Billing/cleanup check (moved from Sat: away) |
+| Dec 19–20 | Sat–Sun | 🚫 Village trip (tentative). No study. If trip is off: Sat = Section 11, Sun = revision |
+| Dec 21 | Mon (WFH) | Quick revision of Sections 8–10 (missed Sunday) + Section 11 Classic Solutions Architecture |
+| Dec 22 | Tue (office) | Section 12 S3 intro (lectures + notes) |
+| Dec 23–29 | Wed–Tue | 🚫 Family trip. No study |
+| Dec 30 | Wed (office) | Section 13 Advanced S3 (lectures + notes) |
+| Dec 31 | Thu (WFH) | Section 14 S3 Security (+ hands-on) |
+| Jan 1 | Fri (WFH) | Section 15 CloudFront + Global Accelerator (+ S3 static site + CloudFront build) |
+| Jan 2 | Sat (WFH) | Section 16 Storage Extras + billing/cleanup check |
+| Jan 3 | Sun | Revision: Sections 8–16. No new topics |
+| Jan 4 → | | Continue course order from Section 17 (decoupling: SQS/SNS/Kinesis …). Replan on Sun Jan 3 |
+
+- Stop EC2 / delete ALB, ASG, RDS same day. Nothing left running before Dec 23 trip.
+- ⚠️ ~8 study days lost to trips → SAA exam target Jan 20–31 is at risk. Rule: if not 80%+ on practice tests by Jan 20 → push exam to mid-Feb.
+- VPC section (late in course) + custom VPC/bastion build follow course order, not README Week 3.
 
 ---
 
