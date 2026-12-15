@@ -3,9 +3,9 @@
 > Auto-updated every Sunday from this repo's commits + the plan in [README.md](README.md).
 > Plan lives in README. This file = reality check against the plan.
 
-**Last updated:** Dec 15, 2026 (Tue, schedule reshuffle: Section 8 = Dec 15–16)
+**Last updated:** Dec 16, 2026 (~1 AM IST: Section 8 part 1 done, ALB + NLB; rest Wed Dec 16 morning)
 **Current phase:** 5 — AWS deep dive + SAA exam (Dec 2, 2026 – Jan 31, 2027)
-**Current week:** AWS Week 2 (Dec 9 – 15), day 5 of 7. Week 1 ✅ complete. Sections 6–7 done (Dec 9–11). Section 8 (ELB + ASG) now Tue–Wed Dec 15–16; rest shifted in course order (see 📅 Reschedule below)
+**Current week:** AWS Week 2 (Dec 9 – 15), day 5 of 7. Week 1 ✅ complete. Sections 6–7 done (Dec 9–11). Section 8 (ELB + ASG) part 1 done Dec 15 night (HA/scalability, ELB, ALB, NLB + hands-on); part 2 Wed Dec 16 morning; rest shifted in course order (see 📅 Reschedule below)
 **Job target:** June 2027
 
 ---
@@ -23,7 +23,7 @@
 | Practice exam best score | — (starts Week 7, need 80%+) |
 | Revision quiz | Sections 3–4: **10/10** (Dec 6) |
 | Bandit levels | 12 / 34 |
-| Maarek SAA course | Sections 1–7 done (Section 7 EC2 instance storage + quiz Dec 10–11). Now: Section 8 ELB + ASG, Dec 15–16. Total course 27.5h |
+| Maarek SAA course | Sections 1–7 done (Section 7 EC2 instance storage + quiz Dec 10–11). Section 8 part 1 done Dec 15 (ALB + NLB); part 2 Wed Dec 16 AM. Total course 27.5h |
 | Study guides (PDF + md) | Sections 3, 4, 5, 6 in `AWS/guides/`. Section 7 guide + `AWS/04-*.md` notes not yet in repo |
 | CloudShell | ⚠️ Hands-on blocked: account verification pending since Dec 5. AWS Support case opened Dec 8 |
 | AWS account | Free plan, opened Dec 3, 2026. $100 credits (+$100 earnable) |
@@ -65,6 +65,8 @@
 - [x] Maarek Section 7 part 1: EBS, EBS snapshots, AMI, each with hands-on. Done Thu Dec 10
 - [x] Maarek Section 7 part 2: instance store, EBS volume types, EBS Multi-Attach, EBS encryption, EFS + hands-on, EFS vs EBS, EBS/EFS cleanup, Section 7 quiz. Done Fri Dec 11 → Section 7 complete
 - [ ] Maarek Section 8: ELB (ALB/NLB/GWLB) + Auto Scaling Groups. ~~Sat Dec 12~~ ~~Mon Dec 14~~ → **Tue–Wed Dec 15–16** (spills into Week 3)
+  - [x] Part 1 (Tue Dec 15 night, done ~1 AM IST Dec 16): High availability + scalability, ELB overview, ALB, ALB hands-on part 1 + 2, NLB, NLB hands-on
+  - [ ] Part 2 (Wed Dec 16 morning): rest of Section 8 (GWLB onward, ASG) + quiz
 - [ ] Build: launch template from AMI → ASG (2 instances) → ALB serving the app. → **Thu Dec 17 (WFH)**
 - [ ] Delete ALB + ASG same day + check Billing → Credits. → **Thu Dec 17**, same day as build
 - [ ] Maarek Section 9: RDS + Aurora + ElastiCache. ~~Sun Dec 13~~ → **Thu Dec 17** (after build)
@@ -76,8 +78,8 @@
 ### 📅 Reschedule (set Dec 15): course order, no sections skipped
 | Date | Day | Plan |
 |------|-----|------|
-| Dec 15 | Tue (office) | Section 8 ELB + ASG, part 1 (lectures + notes) |
-| Dec 16 | Wed (office) | Section 8 ELB + ASG, part 2 (lectures + notes + quiz) |
+| Dec 15 | Tue (office) | ✅ Section 8 part 1: HA + scalability, ELB, ALB (+ hands-on 1 + 2), NLB (+ hands-on). Done ~1 AM IST Dec 16 |
+| Dec 16 | Wed (office) | **Morning:** Section 8 part 2: rest of section (GWLB onward, ASG) + quiz + notes |
 | Dec 17 | Thu (WFH) | ALB + ASG build → delete same day + Billing → Credits. Then Section 9 RDS + Aurora + ElastiCache |
 | Dec 18 | Fri (WFH) | Section 10 Route 53 (+ hands-on). Billing/cleanup check (moved from Sat: away) |
 | Dec 19–20 | Sat–Sun | 🚫 Village trip (tentative). No study. If trip is off: Sat = Section 11, Sun = revision |
@@ -117,6 +119,14 @@
 ## 📓 Weekly log
 
 Newest first. One entry per week, written from commits pushed that week.
+
+### ✅ Dec 15, 2026 (Tue, office): Section 8 part 1 (done ~1 AM IST Dec 16)
+- High availability + scalability: lecture
+- Elastic Load Balancing (ELB) overview: lecture
+- Application Load Balancer (ALB): lecture + hands-on part 1 + part 2
+- Network Load Balancer (NLB): lecture + hands-on
+- ⚠️ Check ALB/NLB/target groups from the hands-on are deleted (load balancers bill by the hour)
+- **Next:** Wed Dec 16 morning: rest of Section 8 (GWLB onward, ASG) + quiz. Thu Dec 17 build stays as planned
 
 ### 🔄 Sunday update: Dec 13, 2026 (AWS Week 2, day 5 of 7)
 **Commits (Dec 7 – 13, IST):** 16 + 10 PR merges (#10–#23)
