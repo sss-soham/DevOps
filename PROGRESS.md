@@ -3,9 +3,9 @@
 > Auto-updated every Sunday from this repo's commits + the plan in [README.md](README.md).
 > Plan lives in README. This file = reality check against the plan.
 
-**Last updated:** Dec 16, 2026 (~1 AM IST: Section 8 part 1 done, ALB + NLB; rest Wed Dec 16 morning)
+**Last updated:** Dec 20, 2026 (Sun, weekly auto-update 20:07 IST)
 **Current phase:** 5 — AWS deep dive + SAA exam (Dec 2, 2026 – Jan 31, 2027)
-**Current week:** AWS Week 2 (Dec 9 – 15), day 5 of 7. Week 1 ✅ complete. Sections 6–7 done (Dec 9–11). Section 8 (ELB + ASG) part 1 done Dec 15 night (HA/scalability, ELB, ALB, NLB + hands-on); part 2 Wed Dec 16 morning; rest shifted in course order (see 📅 Reschedule below)
+**Current week:** AWS Week 3 (Dec 16 – 22), day 5 of 7. Week 2 ⚠️ closed unfinished: Sections 6–7 done, Section 8 half done, ALB + ASG build 0%. No commits since Dec 16 01:17 IST
 **Job target:** June 2027
 
 ---
@@ -14,18 +14,19 @@
 
 | Item | Status |
 |------|--------|
-| Phase on track? | 🟡 Slightly behind (~1–2 days). Sections 5–7 done on time, but Sat Dec 12 plan (Section 8 ELB + ASG + ALB/ASG build) has no commit. Week 2 build still 0% with 2 days left |
-| Commits this week (Dec 7 – 13) | 16 (+10 merge commits). Work days logged: 5 / 7 (Mon–Fri). Sat Dec 12 + Sun Dec 13: 0 so far |
-| Longest gap this week | ~44h and counting: last commit Fri night (Dec 12 00:16 IST) → no commit Sat or Sun as of 20:07 IST |
+| Phase on track? | 🔴 Behind. ~3 study days behind the Dec 15 reschedule: Section 8 part 2 (Dec 16), ALB + ASG build + Section 9 (Dec 17), Section 10 (Dec 18) all have no commit. 2 study days left (Dec 21–22) before family trip Dec 23–29 |
+| Commits this week (Dec 14 – 20) | 4 (+6 merge commits), not counting last Sunday's auto-update. Days with a commit: 3 / 7 (Mon Dec 14, Tue Dec 15, Wed Dec 16 at ~1 AM) |
+| Longest gap this week | ~4 days 19h and counting: last commit Wed Dec 16 01:17 IST → nothing as of Sun Dec 20 20:07 IST |
 | Longest gap overall | 37 days (Oct 26 → Dec 2, 2026) |
-| Daily-commit rule | 🟢 5 days (Mon–Fri). ⚠️ Sat missed; if Sun also missed = **2 missed days = alarm**. Note: most commits land 00:16–01:50 IST, past the midnight target |
-| AWS SAA exam | ⏳ Target: Jan 20 – 31, 2027 |
+| Daily-commit rule | 🟡 3 days. ⚠️ **Alarm rule hit:** Thu Dec 17 + Fri Dec 18 = 2 missed study days in a row. Sat–Sun Dec 19–20 = planned village trip (tentative), no study expected |
+| AWS SAA exam | ⚠️ Target Jan 20 – 31, 2027 at risk. Not 80%+ by Jan 20 → push to mid-Feb |
 | Practice exam best score | — (starts Week 7, need 80%+) |
 | Revision quiz | Sections 3–4: **10/10** (Dec 6) |
 | Bandit levels | 12 / 34 |
-| Maarek SAA course | Sections 1–7 done (Section 7 EC2 instance storage + quiz Dec 10–11). Section 8 part 1 done Dec 15 (ALB + NLB); part 2 Wed Dec 16 AM. Total course 27.5h |
-| Study guides (PDF + md) | Sections 3, 4, 5, 6 in `AWS/guides/`. Section 7 guide + `AWS/04-*.md` notes not yet in repo |
-| CloudShell | ⚠️ Hands-on blocked: account verification pending since Dec 5. AWS Support case opened Dec 8 |
+| Maarek SAA course | Sections 1–7 done. Section 8 part 1 done Dec 15 (HA, ELB, ALB, NLB). Next: Section 8 part 2 (GWLB onward, ASG + quiz), no commit yet. Total course 27.5h |
+| Study guides (PDF + md) | Sections 3–7 done in `AWS/guides/` + `AWS/01`–`04` notes. Section 8 guide + `AWS/05-*.md` pending (section not finished) |
+| CloudShell | ⚠️ Hands-on blocked: account verification pending since Dec 5. AWS Support case opened Dec 8. No update in repo |
+| 💸 Cleanup check | ⚠️ No log that ALB / NLB / target groups from the Dec 15 hands-on were deleted. Check first thing |
 | AWS account | Free plan, opened Dec 3, 2026. $100 credits (+$100 earnable) |
 | ⚠️ Free plan expires | **Feb 24, 2027** (or when credits run out) |
 | 📌 Upgrade to paid plan | **~Feb 20, 2027**: leftover credits stay valid until ~Dec 2027 |
@@ -37,9 +38,9 @@
 | Week | Dates | Build goal | Status |
 |------|-------|------------|--------|
 | 1 | Dec 2 – 8 | Billing alert, IAM user + MFA, AWS CLI, launch EC2, SSH in, run Docker app on it | ✅ Done |
-| 2 | Dec 9 – 15 | ALB + ASG with 2 instances serving the app | 🔥 In progress (Sections 6–7 done, build 0%) |
-| 3 | Dec 16 – 22 | Custom VPC: public + private subnets, bastion host | ⏳ |
-| 4 | Dec 23 – 29 | Static site on S3 + CloudFront; app connected to RDS | ⏳ |
+| 2 | Dec 9 – 15 | ALB + ASG with 2 instances serving the app | ⚠️ Behind (Sections 6–7 done, Section 8 half, build 0%) → carry to Mon Dec 21 |
+| 3 | Dec 16 – 22 | Custom VPC: public + private subnets, bastion host | 🔥 Current. Week 2 carry-overs first. VPC build moves with course order (see Reschedule) |
+| 4 | Dec 23 – 29 | Static site on S3 + CloudFront; app connected to RDS | 🚫 Family trip, no study. S3 + CloudFront moved to Dec 30 – Jan 2 |
 | 5 | Dec 30 – Jan 5 | GitHub Actions CD: push → build → ECR → deploy to ECS | ⏳ |
 | 6 | Jan 6 – 12 | CloudWatch alarms + SNS email alert | ⏳ |
 | 7 | Jan 13 – 19 | Practice exams 1–3, fix weak areas | ⏳ |
@@ -59,29 +60,49 @@
 - [x] Launch EC2, SSH in, run Docker app (Dec 7: user-data httpd, SSH + Instance Connect, `Docker_Practice_Project` + Mongo on :3000)
 - [x] `AWS/` folder created with week-1 notes, pushed (Dec 3)
 
-### Week 2 checklist (Dec 9 – 15)
+### Week 2 checklist (Dec 9 – 15) ⚠️ behind
 - [x] ~~Carry-over: EC2 + Docker app running~~ done Dec 7, no carry-over
 - [x] Maarek Section 6: EC2 SAA level (private/public/Elastic IP, placement groups, ENI, hibernate) + all hands-on + quiz. Done Dec 9–10. Notes + PDF guide merged (PR #19)
 - [x] Maarek Section 7 part 1: EBS, EBS snapshots, AMI, each with hands-on. Done Thu Dec 10
 - [x] Maarek Section 7 part 2: instance store, EBS volume types, EBS Multi-Attach, EBS encryption, EFS + hands-on, EFS vs EBS, EBS/EFS cleanup, Section 7 quiz. Done Fri Dec 11 → Section 7 complete
 - [ ] Maarek Section 8: ELB (ALB/NLB/GWLB) + Auto Scaling Groups. ~~Sat Dec 12~~ ~~Mon Dec 14~~ → **Tue–Wed Dec 15–16** (spills into Week 3)
   - [x] Part 1 (Tue Dec 15 night, done ~1 AM IST Dec 16): High availability + scalability, ELB overview, ALB, ALB hands-on part 1 + 2, NLB, NLB hands-on
-  - [ ] Part 2 (Wed Dec 16 morning): rest of Section 8 (GWLB onward, ASG) + quiz
-- [ ] Build: launch template from AMI → ASG (2 instances) → ALB serving the app. → **Thu Dec 17 (WFH)**
-- [ ] Delete ALB + ASG same day + check Billing → Credits. → **Thu Dec 17**, same day as build
-- [ ] Maarek Section 9: RDS + Aurora + ElastiCache. ~~Sun Dec 13~~ → **Thu Dec 17** (after build)
-- [ ] Maarek Section 10: Route 53. → **Fri Dec 18**
-- [ ] Maarek Section 11: Classic Solutions Architecture. → **Mon Dec 21**
-- [ ] Section 7 notes: `AWS/04-*.md` + `AWS/guides/Section-07-*.pdf`
-- [x] Notes: `AWS/week2-notes.md` pushed Dec 9, 10, 11. ⚠️ Dec 12 missing
+  - [ ] Part 2 (~~Wed Dec 16 morning~~ ⚠️ no commit → **Mon Dec 21**): rest of Section 8 (GWLB onward, ASG) + quiz
+- [ ] Build: launch template from AMI → ASG (2 instances) → ALB serving the app. ~~Thu Dec 17~~ ⚠️ no commit → **Mon Dec 21 (WFH)**
+- [ ] Delete ALB + ASG same day + check Billing → Credits. ~~Thu Dec 17~~ → **Mon Dec 21**, same day as build
+- [ ] Maarek Section 9: RDS + Aurora + ElastiCache. ~~Sun Dec 13~~ ~~Thu Dec 17~~ ⚠️ no commit → carry-over
+- [ ] Maarek Section 10: Route 53. ~~Fri Dec 18~~ ⚠️ no commit → carry-over
+- [ ] Maarek Section 11: Classic Solutions Architecture. Planned Mon Dec 21, sits behind the carry-overs
+- [x] Section 7 notes: `AWS/04-EC2-Instance-Storage.md` + `AWS/guides/Section-07-EC2-Instance-Storage.pdf` (PR #26, Dec 14)
+- [x] Notes: `AWS/week2-notes.md` pushed Dec 9, 10, 11, 14, 15. ⚠️ Dec 12–13 missing
+
+### Week 3 checklist (Dec 16 – 22): carry-overs first
+- [ ] Confirm ALB / NLB / target groups from Dec 15 hands-on are deleted
+- [ ] Section 8 part 2 (GWLB onward, ASG) + quiz
+- [ ] ALB + ASG build, delete same day, Billing → Credits check (= Week 2 build)
+- [ ] Section 9 RDS + Aurora + ElastiCache
+- [ ] Section 10 Route 53
+- [ ] Section 11 Classic Solutions Architecture
+- [ ] Section 12 S3 intro
+- [ ] Quick revision of Section 8 (missed Sunday, trip)
+- [ ] `AWS/week3-notes.md` started
+- [ ] Before Dec 23 trip: nothing left running (EC2, ALB, ASG, RDS, unattached Elastic IPs)
+- ℹ️ README Week 3 build (custom VPC + bastion) follows course order, done at the VPC section
+
+### Week 4 checklist (Dec 23 – 29): from README, shifted by trip
+- 🚫 Family trip Dec 23–29. No study, no new items due
+- [ ] S3: classes, lifecycle, versioning, policies, replication → Dec 30 – Jan 2
+- [ ] CloudFront + static site on S3 build → Jan 1
+- [ ] RDS, Aurora, ElastiCache = Section 9 carry-over
+- [ ] Build: app connected to RDS (no date yet, set in the Jan 3 replan)
 
 ### 📅 Reschedule (set Dec 15): course order, no sections skipped
 | Date | Day | Plan |
 |------|-----|------|
 | Dec 15 | Tue (office) | ✅ Section 8 part 1: HA + scalability, ELB, ALB (+ hands-on 1 + 2), NLB (+ hands-on). Done ~1 AM IST Dec 16 |
-| Dec 16 | Wed (office) | **Morning:** Section 8 part 2: rest of section (GWLB onward, ASG) + quiz + notes |
-| Dec 17 | Thu (WFH) | ALB + ASG build → delete same day + Billing → Credits. Then Section 9 RDS + Aurora + ElastiCache |
-| Dec 18 | Fri (WFH) | Section 10 Route 53 (+ hands-on). Billing/cleanup check (moved from Sat: away) |
+| Dec 16 | Wed (office) | ⚠️ No commit. **Morning:** Section 8 part 2: rest of section (GWLB onward, ASG) + quiz + notes |
+| Dec 17 | Thu (WFH) | ⚠️ No commit. ALB + ASG build → delete same day + Billing → Credits. Then Section 9 RDS + Aurora + ElastiCache |
+| Dec 18 | Fri (WFH) | ⚠️ No commit. Section 10 Route 53 (+ hands-on). Billing/cleanup check (moved from Sat: away) |
 | Dec 19–20 | Sat–Sun | 🚫 Village trip (tentative). No study. If trip is off: Sat = Section 11, Sun = revision |
 | Dec 21 | Mon (WFH) | Quick revision of Sections 8–10 (missed Sunday) + Section 11 Classic Solutions Architecture |
 | Dec 22 | Tue (office) | Section 12 S3 intro (lectures + notes) |
@@ -93,6 +114,7 @@
 | Jan 3 | Sun | Revision: Sections 8–16. No new topics |
 | Jan 4 → | | Continue course order from Section 17 (decoupling: SQS/SNS/Kinesis …). Replan on Sun Jan 3 |
 
+- **Carry-over order (proposed by Dec 20 auto-update, Soham decides):** Mon Dec 21 = Section 8 part 2 + ALB/ASG build + delete. Tue Dec 22 = Section 9 lectures + notes. Sections 10, 11, 12 → from Dec 30, before Section 13. Pushes the Dec 30 – Jan 2 rows back ~3 days
 - Stop EC2 / delete ALB, ASG, RDS same day. Nothing left running before Dec 23 trip.
 - ⚠️ ~8 study days lost to trips → SAA exam target Jan 20–31 is at risk. Rule: if not 80%+ on practice tests by Jan 20 → push exam to mid-Feb.
 - VPC section (late in course) + custom VPC/bastion build follow course order, not README Week 3.
@@ -119,6 +141,30 @@
 ## 📓 Weekly log
 
 Newest first. One entry per week, written from commits pushed that week.
+
+### 🔄 Sunday update: Dec 20, 2026 (AWS Week 3, day 5 of 7)
+**Commits (Dec 14 – 20, IST):** 4 + 6 PR merges (#24–#29)
+- Mon Dec 14 (00:08): Section 7 PDF guide + `AWS/04-EC2-Instance-Storage.md` (#26). Also merged: `CLAUDE.md` work stack (#24), last Sunday's tracker (#25)
+- Mon Dec 14 (23:48): daily log, no new section that day; trip dates noted (#27)
+- Tue Dec 15: README + tracker reschedule to course order (#28)
+- Wed Dec 16 (01:12): Section 8 part 1: HA, ELB, ALB + hands-on, NLB + hands-on (#29)
+- Wed Dec 16 (daytime) → Fri Dec 18: ❌ nothing
+- Sat–Sun Dec 19–20: nothing. Planned village trip (tentative)
+
+**Done:** Section 7 fully closed, notes + PDF in repo. Section 8 half done with ALB + NLB hands-on. Plan reset to course order.
+
+**Missing vs plan:**
+- Wed Dec 16: Section 8 part 2 (GWLB, ASG) + quiz. 0 evidence
+- Thu Dec 17 (WFH): ALB + ASG build + Section 9. 0 evidence. Week 2 build still 0%, slipped 3 times (Dec 12, 14, 17)
+- Fri Dec 18 (WFH): Section 10 + billing/cleanup check. 0 evidence
+- ALB / NLB cleanup from Dec 15 hands-on never logged. Load balancers bill by the hour
+- No `AWS/week3-notes.md`
+- Work may be done but not pushed. Tracker only sees commits. If so, push the log
+
+**Next week focus (Dec 21 – 27):**
+- **Mon Dec 21 (WFH):** check leftover load balancers first. Then Section 8 part 2 + quiz → launch template → ASG (2) → ALB serving app. Delete same day. Billing → Credits
+- **Tue Dec 22 (office):** Section 9 lectures + notes. Final check: nothing running before trip
+- **Wed–Sun Dec 23–27:** 🚫 family trip (till Dec 29). Back Wed Dec 30
 
 ### ✅ Dec 15, 2026 (Tue, office): Section 8 part 1 (done ~1 AM IST Dec 16)
 - High availability + scalability: lecture
